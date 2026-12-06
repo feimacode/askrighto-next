@@ -1,0 +1,29 @@
+{
+  "name": "askrighto-next",
+  "displayName": "Ask Righto next",
+  "version": "0.2.2-dev.2",
+  "description": "Preview build of Ask Righto from its dev branch; it can break. Ask Righto answers everyday Australian questions from public data: electricity and gas plans, uni course and admissions information for parents, careers advisers and adult applicants, and courses for international applicants. These skills help the assistant use its tools: quote only tool results, show the source and date, and never guess.",
+  "author": {
+    "name": "feimacode",
+    "url": "https://github.com/feimacode"
+  },
+  "homepage": "https://github.com/feimacode/askrighto",
+  "repository": "https://github.com/feimacode/askrighto",
+  "license": "MIT",
+  "keywords": [
+    "australia",
+    "energy",
+    "electricity",
+    "gas",
+    "uni-courses",
+    "admissions",
+    "international-students",
+    "cricos",
+    "public-data",
+    "compare"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://github.com/feimacode/askrighto/blob/main/docs/support.md",
+  "privacyPolicyUrl": "https://github.com/feimacode/askrighto/blob/main/docs/legal/privacy.md",
+  "termsOfServiceUrl": "https://github.com/feimacode/askrighto/blob/main/docs/legal/terms.md"
+}

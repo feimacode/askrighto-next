@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "askrighto-next": {
+      "type": "http",
+      "url": "https://askrighto-dev.feimacode.com/mcp"
+    }
+  }
+}
