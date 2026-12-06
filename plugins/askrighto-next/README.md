@@ -2,7 +2,7 @@
 
 Preview builds of [Ask Righto](https://github.com/feimacode/askrighto), rebuilt every night from its `dev` branch when it has changed. They can break: for everyday use, install `askrighto` from the main repository or the directory instead.
 
-This build: `0.2.2-dev.2`, server `https://askrighto-dev.feimacode.com/mcp`. A workflow writes this repository; changes made here are overwritten.
+This build: `0.2.2-dev.3`, server `https://askrighto-dev.feimacode.com/mcp`. A workflow writes this repository; changes made here are overwritten.
 
 ## Install
 
