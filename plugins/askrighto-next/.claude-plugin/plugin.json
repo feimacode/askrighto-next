@@ -1,7 +1,7 @@
 {
   "name": "askrighto-next",
   "displayName": "Ask Righto next",
-  "version": "0.2.2-dev.4",
+  "version": "0.2.2-dev.5",
   "description": "Preview build of Ask Righto from its dev branch; it can break. Ask Righto answers everyday Australian questions from public data: electricity and gas plans, uni course and admissions information for parents, careers advisers and adult applicants, and courses for international applicants. These skills help the assistant use its tools: quote only tool results, show the source and date, and never guess.",
   "author": {
     "name": "feimacode",
